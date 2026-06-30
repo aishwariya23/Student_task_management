@@ -13,7 +13,7 @@ import { UserContext } from "./context/UserContext";
 const root = ReactDOM.createRoot(document.getElementById('root'));
 const userData = {
   name: "Steve",
-  role: "Student",
+  role: "Developer",
 };
 
 
